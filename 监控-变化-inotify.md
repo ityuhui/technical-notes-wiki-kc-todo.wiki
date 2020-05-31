@@ -1,0 +1,1 @@
+inotifywait -rm /opt/pcm/web-portal/gui -e modify
